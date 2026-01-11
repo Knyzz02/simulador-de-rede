@@ -87,15 +87,15 @@ python app.py
 ## 🔐 Segurança
 Este projeto possui **escopo local**.
 
-Versões iniciais continham vulnerabilidades simples (ex.: uso inseguro de `strcpy`), que foram **identificadas e corrigidas** em versões posteriores.
+Versões iniciais continham vulnerabilidades simples (ex.: uso inseguro de `strcpy`), que foram **identificadas e corrigidas** nesta versão.
 
 O impacto de falhas é limitado ao ambiente local, sem exposição direta à internet.
 
 ---
 
 ## 🚧 Status do projeto
-- **v1.0** – versão inicial funcional
-- **v2.0 (planejada)** – foco em segurança, validação de entradas e organização interna
+- **v1.0(versão posterior)** – versão inicial funcional
+- **v2.0(esta versão)** – foco em segurança, validação de entradas e organização interna
 
 ---
 
