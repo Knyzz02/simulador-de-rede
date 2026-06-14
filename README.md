@@ -1,7 +1,7 @@
-# 🖧 Simulador de Redes (Python + C)
+# 🖧 Interface Python-C
 
 ## 📌 Visão geral
-Este projeto é um **simulador de redes local** desenvolvido em **Python** e **C**, com foco em demonstrar a **integração entre linguagens** usando `ctypes`, organização de código e consciência de **segurança**.
+Este projeto é uma demonstração educacional de integração entre Python e C usando `ctypes`, organização de código e consciência de **segurança**.
 
 A aplicação permite criar **hosts** e **servidores** por meio de uma interface gráfica (Tkinter), armazenar os dados localmente e listá-los posteriormente.
 
@@ -28,7 +28,7 @@ A aplicação permite criar **hosts** e **servidores** por meio de uma interface
 
 ## 📁 Estrutura do projeto
 ```
-simulador-de-rede/
+interface-python-c/
 ├── app.py
 ├── requirements.txt
 ├── README.md
@@ -47,8 +47,8 @@ simulador-de-rede/
 
 ### 1️⃣ Clonar o repositório
 ```bash
-git clone https://github.com/Knyzz02/simulador-de-rede.git
-cd simulador-de-rede
+git clone https://github.com/Knyzz02/interface-python-c.git
+cd interface-python-c
 ```
 
 ### 2️⃣ Criar e ativar ambiente virtual
@@ -68,7 +68,7 @@ pip install -r requirements.txt
 Dentro da pasta `lib/`:
 
 ```bash
-gcc -shared -fPIC simulador.c -o simulador.so
+gcc -shared -fPIC integration.c -o integration.so
 ```
 
 Depois, ajuste no `app.py` o **nome ou caminho** da biblioteca caso necessário.
@@ -87,15 +87,15 @@ python app.py
 ## 🔐 Segurança
 Este projeto possui **escopo local**.
 
-Versões iniciais continham vulnerabilidades simples (ex.: uso inseguro de `strcpy`), que foram **identificadas e corrigidas** em versões posteriores.
+Versões iniciais continham vulnerabilidades simples (ex.: uso inseguro de `strcpy`), que foram **identificadas e corrigidas** nesta versão.
 
 O impacto de falhas é limitado ao ambiente local, sem exposição direta à internet.
 
 ---
 
 ## 🚧 Status do projeto
-- **v1.0** – versão inicial funcional
-- **v2.0 (planejada)** – foco em segurança, validação de entradas e organização interna
+- **v1.0(versão posterior)** – versão inicial funcional
+- **v2.0(esta versão)** – foco em segurança, validação de entradas e organização interna
 
 ---
 
